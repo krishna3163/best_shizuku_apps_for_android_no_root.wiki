@@ -38,6 +38,11 @@
 - ⚡ [Shizuku Web Portal](https://github.com/krishna3163/shizuku-web)
 - 📱 [Awesome Android Repos](https://github.com/krishna3163/awesome-android-app-repositories)
 
+### 💬 Community & Chat
+- 💬 [GitHub Discussions](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/discussions)
+- ✈️ [Telegram Chat: @kk3163019](https://t.me/kk3163019)
+- 💡 [Suggest an App](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/issues/new?template=app-suggestion.yml)
+
 ---
 
 ### 📬 Maintainer Contact
